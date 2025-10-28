@@ -1,4 +1,4 @@
-# Content Cannibalization Detection & Diversity-Aware Ranking
+# Content Cannibalization Detection and Diversity-Aware Ranking
 
 ## Problem
 
