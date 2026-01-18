@@ -1,4 +1,4 @@
-# Content Cannibalization Detection and Diversity-Aware Ranking
+# Content Cannibalization Detection and Diversity Aware Ranking
 
 ## Problem
 
@@ -222,9 +222,7 @@ This project demonstrates production-ready content cannibalization detection. To
 
 MIT License - Feel free to use this approach in your recommendation systems.
 
-## Contact
 
-For questions about implementation or Netflix-specific applications, please open an issue.
 
 ---
 
